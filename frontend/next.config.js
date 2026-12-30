@@ -2,6 +2,7 @@
 const nextConfig = {
   reactStrictMode: true,
   output: "standalone",
+  turbopack: { root: process.cwd() },
 };
 
 module.exports = nextConfig;
